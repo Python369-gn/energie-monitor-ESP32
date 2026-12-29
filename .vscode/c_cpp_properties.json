@@ -1,0 +1,78 @@
+{
+  "env": {
+    "esp": "${workspaceFolder}/.vscode/arduino/esp32-2.0.17",
+    "sdk": "${workspaceFolder}/.vscode/arduino/esp32-2.0.17/tools/sdk/esp32"
+  },
+  "configurations": [
+    {
+      "name": "ESP32 Arduino",
+      "compilerPath": "/usr/bin/g++",
+      "compilerArgs": [
+        "-m32",
+        "-nostdinc++"
+      ],
+      "intelliSenseMode": "linux-gcc-x86",
+      "cppStandard": "gnu++11",
+      "defines": [
+        "ARDUINO=10819",
+        "ESP32",
+        "ARDUINO_ARCH_ESP32",
+        "ARDUINO_ESP32_DEV",
+        "ESP_PLATFORM",
+        "HAVE_CONFIG_H",
+        "_GNU_SOURCE",
+        "__XTENSA__"
+      ],
+      "forcedInclude": [
+        "${esp}/cores/esp32/Arduino.h"
+      ],
+      "includePath": [
+        "${esp}/cores/esp32",
+        "${esp}/variants/esp32",
+        "${esp}/libraries/WiFi/src",
+        "${workspaceFolder}/.vscode/arduino/PubSubClient-2.8.0/src",
+        "${sdk}/qio_qspi/include",
+        "${sdk}/include/newlib/platform_include",
+        "${sdk}/include/freertos/include",
+        "${sdk}/include/freertos/include/esp_additions/freertos",
+        "${sdk}/include/freertos/port/xtensa/include",
+        "${sdk}/include/freertos/include/esp_additions",
+        "${sdk}/include/esp_hw_support/include",
+        "${sdk}/include/esp_hw_support/include/soc",
+        "${sdk}/include/esp_hw_support/include/soc/esp32",
+        "${sdk}/include/heap/include",
+        "${sdk}/include/log/include",
+        "${sdk}/include/lwip/include/apps",
+        "${sdk}/include/lwip/lwip/src/include",
+        "${sdk}/include/lwip/port/esp32/include",
+        "${sdk}/include/lwip/port/esp32/include/arch",
+        "${sdk}/include/soc/include",
+        "${sdk}/include/soc/esp32",
+        "${sdk}/include/soc/esp32/include",
+        "${sdk}/include/hal/esp32/include",
+        "${sdk}/include/hal/include",
+        "${sdk}/include/esp_rom/include",
+        "${sdk}/include/esp_rom/include/esp32",
+        "${sdk}/include/esp_common/include",
+        "${sdk}/include/esp_system/include",
+        "${sdk}/include/xtensa/include",
+        "${sdk}/include/xtensa/esp32/include",
+        "${sdk}/include/driver/include",
+        "${sdk}/include/esp_wifi/include",
+        "${sdk}/include/esp_event/include",
+        "${sdk}/include/esp_netif/include",
+        "${sdk}/include/esp_eth/include",
+        "${sdk}/include/tcpip_adapter/include",
+        "${sdk}/include/esp_timer/include",
+        "${sdk}/include/spi_flash/include",
+        "${sdk}/include/protocomm/include/common",
+        "${sdk}/include/protocomm/include/security",
+        "${sdk}/include/wifi_provisioning/include",
+        "${workspaceFolder}/.vscode/arduino/xtensa/c++/8.4.0",
+        "${workspaceFolder}/.vscode/arduino/xtensa/c++/8.4.0/xtensa-esp32-elf",
+        "${workspaceFolder}/.vscode/arduino/xtensa"
+      ]
+    }
+  ],
+  "version": 4
+}
